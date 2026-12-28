@@ -103,3 +103,10 @@ written down in `PERSONALITY.md` so a buyer can read it and edit the
 replies in plain text. Demo only — it does not read a real live chat
 until the buyer connects it with their own account and key, following
 that platform's rules.
+
+
+## New specifications v1000.0 (28 Dec 2026)
+- Local/offline-first and privacy where relevant; honest demo/starter limits — no fake live, real-money, carrier, military or audited claims.
+- How to use: follow this README's setup steps on your own machine; keep credentials in your own config, never commit secrets.
+- Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
+- © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
