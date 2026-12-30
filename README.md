@@ -42,6 +42,7 @@ Press Ctrl+C to stop the server.
 - `PRIVACY.md` — privacy statement (no account, no tracking, works offline).
 - `CHANGELOG.md` — what changed in v1.3.0.
 
+Also included in this package: `.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `BRANCH-PROTECTION.md` · `CODEOWNERS` · `CODE_OF_CONDUCT.md` · `CONTRIBUTING.md` · `LICENSE` · `PERSONALITY.md` · `SECURITY.md` · `SUPPORT.md` · `test.js` — support, privacy, security, licence and GitHub permission files where shown. Ask first / pull request only / only moelzy merges; never send passwords, card details or codes.
 
 ## What's new in v1.3.0
 
@@ -119,3 +120,12 @@ that platform's rules.
 - Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
 - PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
 
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo Bot API uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `the package picture pack`. Image: AI-generated realistic picture — not a photograph. Honest limits: demo mode tests every endpoint without starting a server.
